@@ -18,6 +18,7 @@ public class PostRepository {
     if (post.getId() == null) {
       post.setId(++idCounter);
     }
+    System.out.println("test");
     posts.put(post.getId(), post);
     return post;
   }
